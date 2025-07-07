@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
-    "start": "node .next/standalone/server.js",
+    "dev": "node init && next dev --turbopack",
+    "build": "node init && next build",
+    "start": "node init && node .next/standalone/server.js",
     "lint": "next lint",
     "gcp-build": "npm run build"
   },
@@ -22,9 +22,7 @@
     "@tailwindcss/postcss": "^4",
     "tailwindcss": "^4"
   },
-    "engines": {
-      "node": "22.x"
-    }  
+  "engines": {
+    "node": "22.x"
+  }
 }
-
-

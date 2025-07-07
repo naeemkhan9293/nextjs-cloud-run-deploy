@@ -33,7 +33,6 @@ yarn-error.log*
 
 # env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -43,5 +42,5 @@ yarn-error.log*
 next-env.d.ts
 
 # IDEs and editors
-.vscode/
 .idea/
+config.bat
